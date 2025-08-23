@@ -1,0 +1,15 @@
+Hazlo mas legible y contextualizado 
+Se debe restaurar de fabrica el dispositivo 
+tener instalado el SDK (adb) en la pc para luego conectar por usb al  Android para obtener la máxima restricción posible
+Se debe activar en opciones de desarollaro la depuración USB en el Android 
+-------------------------------------------------------------------------------------------------------------------------
+Una vez cumplido lo anterior se debe instalar el apk correspondiente a la sala en este ejemplo SalaVedia_Brasil
+En caso de
+Una vez instalado procedemos a ejecutar estos comando 
+adb devices(Saber que dispositivo esta conectado)
+adb shell dpm set-device-owner com.example.webviewkiosk/.DeviceAdminReceiver (Activar como device owner)
+-------------------------------------------------------------------------------------------------------------------------
+Estableceer permisos de admin y de suporsicon
+Por ultimo establecer como launcher la aplicación
+----------------
+Ya se puede ingresara  ala aplicación y dejar logueado en la sala. Una vez hecho esto hay una salida de escape presionando 5 veces el botón de encendido y poniendo password Bidcom123 debemos cambiar al launcher por default

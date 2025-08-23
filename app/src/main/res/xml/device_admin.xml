@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <force-lock />
+        <wipe-data />
+        <reset-password />
+        <limit-password />
+        <watch-login />
+        <encrypted-storage />
+        <disable-camera />
+        <disable-keyguard-features />
+        <disable-account-management />
+        <disable-app-installation />
+        <disable-app-uninstallation />
+        <disable-status-bar />
+        <disable-safe-boot />
+        <disable-factory-reset />
+        <disable-add-user />
+        <disable-mount-physical-media />
+        <disable-unmute-microphone />
+        <disable-adjust-volume />
+        <disable-sms />
+        <disable-outgoing-calls />
+        <disable-incoming-calls />
+        <disable-screen-capture />
+        <disable-ca-cert />
+        <disable-vpn />
+        <disable-bluetooth />
+        <disable-wifi />
+        <disable-data-connectivity />
+        <disable-usb-storage />
+        <disable-external-storage />
+        <disable-network-monitoring />
+        <disable-status-reporting />
+        <disable-bug-report />
+        <disable-device-owners />
+        <disable-system-apps />
+        <disable-uninstall-blocked-packages />
+        <disable-outgoing-beam />
+        <disable-incoming-beam />
+    </uses-policies>
+</device-admin> 

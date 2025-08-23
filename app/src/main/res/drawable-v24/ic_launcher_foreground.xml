@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Fondo azul del icono -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M0,0h108v108h-108z" />
+    
+    <!-- Letra B grande -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,20h12v68h-12z" />
+    
+    <!-- Parte superior de la B -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,20h12v25h-12z" />
+    
+    <!-- Parte inferior de la B -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M25,45h12v25h-12z" />
+    
+    <!-- Curva superior de la B -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M29,25h8v15h-8z" />
+    
+    <!-- Curva inferior de la B -->
+    <path
+        android:fillColor="#2196F3"
+        android:pathData="M29,50h8v15h-8z" />
+    
+    <!-- Flecha curva -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,65q-5,-15 0,-30l8,0q-3,12 0,30z" />
+    
+    <!-- Punta de la flecha -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,35l8,0l-4,8z" />
+    
+    <!-- Línea de la flecha -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M45,35h15v2h-15z" />
+</vector>
